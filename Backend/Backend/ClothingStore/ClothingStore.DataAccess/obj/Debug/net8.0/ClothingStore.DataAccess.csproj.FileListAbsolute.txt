@@ -1,0 +1,38 @@
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.csproj.AssemblyReference.cache
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.AssemblyInfoInputs.cache
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.AssemblyInfo.cs
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.deps.json
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.dll
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.pdb
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.dll
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\refint\ClothingStore.DataAccess.dll
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.pdb
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ref\ClothingStore.DataAccess.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.deps.json
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.pdb
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.csproj.AssemblyReference.cache
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.AssemblyInfoInputs.cache
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.AssemblyInfo.cs
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.csproj.CoreCompileInputs.cache
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\refint\ClothingStore.DataAccess.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.pdb
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ref\ClothingStore.DataAccess.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.sourcelink.json
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.deps.json
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.dll
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\bin\Debug\net8.0\ClothingStore.DataAccess.pdb
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.csproj.AssemblyReference.cache
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.AssemblyInfoInputs.cache
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.AssemblyInfo.cs
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.csproj.CoreCompileInputs.cache
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.sourcelink.json
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.dll
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\refint\ClothingStore.DataAccess.dll
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ClothingStore.DataAccess.pdb
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.DataAccess\obj\Debug\net8.0\ref\ClothingStore.DataAccess.dll

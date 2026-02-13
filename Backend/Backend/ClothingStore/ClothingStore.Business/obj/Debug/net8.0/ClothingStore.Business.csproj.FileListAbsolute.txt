@@ -1,0 +1,47 @@
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.deps.json
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.dll
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.pdb
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.AssemblyInfoInputs.cache
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.AssemblyInfo.cs
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.csproj.CoreCompileInputs.cache
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.dll
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\refint\ClothingStore.Business.dll
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.pdb
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ref\ClothingStore.Business.dll
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.csproj.AssemblyReference.cache
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.DataAccess.dll
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.DataAccess.pdb
+C:\Users\applebuy\Desktop\Collage\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\Clothing.85E7E9BC.Up2Date
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.deps.json
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.pdb
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.DataAccess.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.DataAccess.pdb
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.csproj.AssemblyReference.cache
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.GeneratedMSBuildEditorConfig.editorconfig
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.AssemblyInfoInputs.cache
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.AssemblyInfo.cs
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.csproj.CoreCompileInputs.cache
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\Clothing.85E7E9BC.Up2Date
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\refint\ClothingStore.Business.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.pdb
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ref\ClothingStore.Business.dll
+E:\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.sourcelink.json
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.dll
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\refint\ClothingStore.Business.dll
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.pdb
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.deps.json
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.dll
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.Business.pdb
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.DataAccess.dll
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\bin\Debug\net8.0\ClothingStore.DataAccess.pdb
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.csproj.AssemblyReference.cache
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.GeneratedMSBuildEditorConfig.editorconfig
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.AssemblyInfoInputs.cache
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.AssemblyInfo.cs
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.csproj.CoreCompileInputs.cache
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ClothingStore.Business.sourcelink.json
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\Clothing.85E7E9BC.Up2Date
+E:\project trainning field final\Backend\Backend\ClothingStore\ClothingStore.Business\obj\Debug\net8.0\ref\ClothingStore.Business.dll
